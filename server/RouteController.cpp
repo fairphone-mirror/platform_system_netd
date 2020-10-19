@@ -86,9 +86,9 @@ const char* const ROUTE_TABLE_NAME_MAIN  = "main";
 // that will warn us if upstream has given these values some other meaning.
 const uint16_t FRA_UID_START = 18;
 const uint16_t FRA_UID_END   = 19;
-static_assert(FRA_UID_START > FRA_MAX,
-             "Android-specific FRA_UID_{START,END} values also assigned in Linux uapi. "
-             "Check that these values match what the kernel does and then update this assertion.");
+// static_assert(FRA_UID_START > FRA_MAX,
+//              "Android-specific FRA_UID_{START,END} values also assigned in Linux uapi. "
+//              "Check that these values match what the kernel does and then update this assertion.");
 
 // None of our regular routes specify priority, which causes them to have the default priority.
 // For default throw routes, we use a fixed priority of 100000.
